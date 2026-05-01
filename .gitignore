@@ -1,0 +1,26 @@
+/data
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+.npm-cache/
+
+# Backend runtime artifacts
+backend/.env
+backend/key_stat.json
+backend/zone_counts.json
+backend/*.avi
+.ultralytics/
+yolov8n.pt
